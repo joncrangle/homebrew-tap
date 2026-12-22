@@ -1,6 +1,6 @@
 cask "castoff" do
-  version "0.2.0"
-  sha256 "15d574dfe511c6f008470f9c6d5ae591312700a5739c51abbef8435ffc5b06e1"
+  version "0.2.1"
+  sha256 "b198a4057e6c740db37844caada2aa86c5ffcb48991878e634551251a7eca91a"
 
   url "https://github.com/joncrangle/castoff/releases/download/v#{version}/Castoff-#{version}.app.zip"
   name "Castoff"
